@@ -14,10 +14,10 @@ const btnFoto = document.getElementById('btn-foto');
 let fotoAtual = 1;
 btnFoto.addEventListener('click', function () {
   if (fotoAtual === 1) {
-    foto.src = 'foto2.jpg';
+    foto.src = '../images/foto2.jpg';
     fotoAtual = 2;
   } else {
-    foto.src = 'foto1.jpg';
+    foto.src = '../images/foto1.jpg';
     fotoAtual = 1;
   }
 });

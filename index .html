@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steve Jobs — Biografia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="btn-tema">Modo claro / escuro</button>
+
+  <main class="container">
+    <header class="menu">
+      <button class="btn-nav" data-destino="sobre">Sobre</button>
+      <button class="btn-nav" data-destino="curiosidades">Curiosidades</button>
+      <button class="btn-nav" data-destino="frases">Frases</button>
+      <button class="btn-nav" data-destino="interaja">Interaja</button>
+    </header>
+
+    <h1>Steve Jobs</h1>
+
+    <img id="foto" src="foto1.jpg" alt="Retrato de Steve Jobs, cofundador da Apple">
+
+    <div>
+      <button id="btn-foto">Trocar a foto</button>
+    </div>
+
+    <section id="sobre">
+      <h2>Quem foi?</h2>
+      <p>
+        Steven Paul Jobs nasceu em San Francisco, Estados Unidos, em 24 de fevereiro de 1955.
+        Foi adotado ainda bebê e cresceu na região que hoje é conhecida como Vale do Silício,
+        onde teve contato cedo com a eletrônica.
+      </p>
+      <p>
+        Em 1976, junto com Steve Wozniak, fundou a Apple na garagem de casa. Em 1985 deixou a
+        empresa, criou a NeXT e comprou o estúdio que viria a ser a Pixar. Voltou à Apple em 1997
+        e liderou o lançamento de produtos como iMac, iPod, iPhone e iPad. Faleceu em 5 de outubro de 2011.
+      </p>
+    </section>
+
+    <section id="curiosidades">
+      <h2>Curiosidades</h2>
+      <button id="btn-curiosidades">Mostrar / Ocultar curiosidades</button>
+      <ul id="lista">
+        <li>Largou a faculdade (Reed College), mas continuou assistindo a aulas de caligrafia, que inspiraram as fontes do Macintosh.</li>
+        <li>Foi demitido da própria empresa, a Apple, em 1985, e voltou 12 anos depois.</li>
+        <li>Foi o maior acionista individual da Disney após vender a Pixar para o estúdio.</li>
+        <li>Apresentou o primeiro iPhone em 2007.</li>
+      </ul>
+    </section>
+
+    <section id="frases">
+      <h2>Frases marcantes</h2>
+      <blockquote id="frase">
+        "A única maneira de fazer um excelente trabalho é amar o que você faz."
+      </blockquote>
+      <button id="btn-frase">Próxima frase</button>
+    </section>
+
+    <section>
+      <h2>Saiba mais</h2>
+      <p>
+        <a href="https://pt.wikipedia.org/wiki/Steve_Jobs" target="_blank" rel="noopener">Leia mais sobre Steve Jobs na Wikipédia</a>
+      </p>
+    </section>
+
+    <section id="interaja" class="acoes">
+      <h2>Interaja</h2>
+      <button id="btn-curtir">Curtir (<span id="contador">0</span>)</button>
+    </section>
+
+    <footer>
+      <p><strong>Integrantes do grupo:</strong></p>
+      <ul class="integrantes">
+        <li>José Adriel Pereira da Silva</li>
+        <li>Gabriel Ribeiro de Almeida</li>
+        <li>Guilherme Oliveira de Miranda</li>
+        <li>Matheus Levi Santos Andrade</li>
+        <li>Bruno do Santos Teles</li>
+      </ul>
+    </footer>
+  </main>
+
+  <button id="btn-topo" class="hidden">↑ Topo</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

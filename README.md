@@ -51,15 +51,23 @@ Os resultados são analisados considerando métricas como:
 
 ### 2. Testes de regressão
 
-**Status: Pendente**
+**Status: Implementado**
 
-Serão utilizados para verificar se alterações realizadas no projeto comprometem funcionalidades que já existiam anteriormente.
+O teste de regressão verifica se o conteúdo, os menus e as funcionalidades principais continuam presentes.
+
+**Teste de regressão (`teste-regressao.js`)**
+
+Valida o título da página, os quatro menus e os controles de interação, com 50 usuários virtuais durante 1 minuto.
 
 ### 3. Testes de integração
 
-**Status: Pendente**
+**Status: Implementado**
 
-Serão utilizados para verificar o funcionamento conjunto dos componentes da aplicação.
+O teste de integração verifica o funcionamento conjunto entre a página HTML, seus estilos, seu JavaScript e suas imagens.
+
+**Teste de integração (`teste-integracao.js`)**
+
+Faz requisições para o HTML, CSS, JavaScript e as duas imagens, com 70 usuários virtuais durante 1 minuto.
 
 ## ▶️ Execução dos testes de desempenho
 
@@ -70,22 +78,40 @@ No terminal, estando na pasta principal do projeto, execute:
 **Teste de carga:**
 
 ```bash
-k6 run tests/performance/teste-carga.js
+k6 run projeto/tests/performance/teste-carga.js
 ```
 
 **Teste de estresse:**
 
 ```bash
-k6 run tests/performance/teste-estresse.js
+k6 run projeto/tests/performance/teste-estresse.js
 ```
 
-Os resultados são apresentados diretamente no terminal após a execução.
+**Teste de regressão:**
+
+```bash
+k6 run projeto/tests/performance/teste-regressao.js
+```
+
+**Teste de integração:**
+
+```bash
+k6 run projeto/tests/performance/teste-integracao.js
+```
+
+Se o projeto estiver publicado ou executado em outra porta ou endereço, use o parâmetro `BASE_URL`:
+
+```bash
+k6 run -e BASE_URL=http://127.0.0.1:5500/Whendel-Lisa-main projeto/tests/performance/teste-regressao.js
+```
+
+Os resultados são apresentados diretamente no terminal após a execução. Os testes verificam respostas HTTP e não simulam cliques no navegador.
 
 ## 📊 Resultados dos testes
 
 Os resultados obtidos durante a execução dos testes são registrados por meio de capturas de tela, permitindo documentar e comparar o comportamento da aplicação em diferentes cenários.
 
-As evidências devem ser armazenadas na pasta `tests/resultados/`.
+As evidências devem ser armazenadas em `projeto/tests/resultados/`, organizadas por tipo de teste. Os prints de regressão e integração ficam, respectivamente, em `teste regressao/` e `teste integracao/`.
 
 ## 🎓 Contexto acadêmico
 

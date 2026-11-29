@@ -1,8 +1,8 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
-const BASE_URL = __ENV.BASE_URL || 'http://127.0.0.1:5500/Whendel-Lisa-main';
-const PAGINA = `${BASE_URL}/projeto/src/index%20.html`;
+const BASE_URL = __ENV.BASE_URL || 'http://127.0.0.1:5500';
+const PAGINA = `${BASE_URL}/projeto/src/index.html`;
 
 export const options = {
   vus: 50,

@@ -102,7 +102,7 @@ k6 run projeto/tests/performance/teste-integracao.js
 Se o projeto estiver publicado ou executado em outra porta ou endereço, use o parâmetro `BASE_URL`:
 
 ```bash
-k6 run -e BASE_URL=http://127.0.0.1:5500/Whendel-Lisa-main projeto/tests/performance/teste-regressao.js
+k6 run -e BASE_URL=http://127.0.0.1:5500 projeto/tests/performance/teste-regressao.js
 ```
 
 Os resultados são apresentados diretamente no terminal após a execução. Os testes verificam respostas HTTP e não simulam cliques no navegador.

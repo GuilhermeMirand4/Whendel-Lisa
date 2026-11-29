@@ -1,6 +1,9 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
+const BASE_URL = __ENV.BASE_URL || 'http://127.0.0.1:5500';
+const PAGINA = `${BASE_URL}/projeto/src/index.html`;
+
 export const options = {
   stages: [
     { duration: '30s', target: 50 },
@@ -13,9 +16,7 @@ export const options = {
 };
 
 export default function () {
-  const resposta = http.get(
-    'http://127.0.0.1:5500/projeto/src/index%20.html'
-  );
+  const resposta = http.get(PAGINA);
 
   check(resposta, {
     'O site respondeu corretamente': (r) => r.status === 200,

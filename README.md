@@ -1,8 +1,8 @@
 # Projeto — Testes e Qualidade de Software
 
-> 🚧 **Status do projeto: EM DESENVOLVIMENTO**
+> ✅ **Status do projeto: CONCLUÍDO**
 >
-> O projeto ainda não foi concluído. Algumas etapas da atividade estão em andamento, incluindo a implementação e execução dos testes automatizados.
+> O projeto foi finalizado, incluindo a implementação das funcionalidades JavaScript, o desenvolvimento e a execução dos testes automatizados.
 
 ## 📌 Sobre o projeto
 
@@ -115,12 +115,10 @@ As evidências devem ser armazenadas em `projeto/tests/resultados/`, organizadas
 
 ## 🎓 Contexto acadêmico
 
-**Disciplina:** Engenharia de Requisitos, Teste e Qualidade de Software  
-**Atividade:** Avaliativa AV2  
+**Disciplina:** Engenharia de Requisitos, Teste e Qualidade de Software
+**Atividade:** Avaliativa AV2
 **Curso:** Análise e Desenvolvimento de Sistemas
-
-Projeto desenvolvido como atividade acadêmica, com o objetivo de aplicar conhecimentos de desenvolvimento web e práticas de teste de software.
 
 ---
 
-*Projeto em desenvolvimento. Este README será atualizado conforme novas etapas forem concluídas.*
+**Projeto finalizado e concluído**, atendendo às etapas propostas para a atividade avaliativa AV2.
